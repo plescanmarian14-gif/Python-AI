@@ -1,0 +1,35 @@
+[
+  {
+    "furnizor": "Necunoscută",
+    "data_bon": "Necunoscută",
+    "produse": [],
+    "suma_totala": 0.0,
+    "moneda": "RON",
+    "contine_alcool": false,
+    "status_decont": "Aprobat Integral",
+    "suma_aprobata": 0.0,
+    "procesat_la": "2026-12-15 16:07"
+  },
+  {
+    "furnizor": "PROBIRO SRL",
+    "data_bon": "2017-02-28",
+    "produse": [
+      "(M-CRO004) Laptop Toshiba Satellite C650-1EN cu procesor Intel® Celeron® 900 2.2 GHz, 2GB, 250GB, Negru",
+      "(M-JZK048) Monitor LCD Samsung T220 (22 inch)",
+      "(M-UXV045) Multifunctional HP M1522NF",
+      "(D-JHB040) Organizer A4 cu 2 compartimente, diverse indexuri",
+      "(D-NVO038) Perforator Eagle 6087P",
+      "(D-FDT036) Perforator Perfect Office Help MXZ002",
+      "(D-FDT036) Perforator Perfect Office Help MXZ002",
+      "(D-ZNL034) Pix cu mecanism Trendex Penac",
+      "(D-TCC032) Planner lunar magnetic 90X60 cm",
+      "(REV-K998) Revista Money Expres"
+    ],
+    "suma_totala": 5284.61,
+    "moneda": "RON",
+    "contine_alcool": false,
+    "status_decont": "Aprobat Parțial (Plafon 75)",
+    "suma_aprobata": 75.0,
+    "procesat_la": "2026-12-15 16:08"
+  }
+]
