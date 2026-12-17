@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-17 15:32:48", "actiune": "chat_rag", "durata_sec": 0.401, "status": "ok", "detalii": "A folosit search_in_proceeding"}
+{"timestamp": "2026-12-17 15:36:19", "actiune": "chat_rag", "durata_sec": 0.401, "status": "ok", "detalii": "A folosit search_in_proceeding", "model": "gemini-2.5-pro"}
+{"timestamp": "2026-12-17 15:44:14", "actiune": "chat_rag", "durata_sec": 0.401, "status": "ok", "detalii": "A folosit search_in_proceeding", "model": "gemini-2.5-pro"}
+{"timestamp": "2026-12-17 15:44:55", "actiune": "chat_rag", "durata_sec": 0.4, "status": "ok", "detalii": "A folosit search_in_proceeding", "model": "gemini-2.5-pro"}
